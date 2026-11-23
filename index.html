@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research internships at MBZUAI for MVA students, 2027</title>
+  <meta name="description" content="Research internship proposals from the Computing and Mathematical Sciences Division of MBZUAI, Abu Dhabi, for students of the MVA master's (ENS Paris-Saclay), from April 2027.">
+  <meta property="og:title" content="Research internships at MBZUAI for MVA students, 2027">
+  <meta property="og:description" content="Internship proposals from MBZUAI's Computing and Mathematical Sciences Division, Abu Dhabi, from April 2027.">
+  <meta property="og:image" content="https://mbzuai-mva-2027.github.io/assets/mbzuai-logo-navy.png">
+  <meta property="og:url" content="https://mbzuai-mva-2027.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://mbzuai-mva-2027.github.io/">
+  <meta name="theme-color" content="#0c2945">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <style>
+    :root {
+      --navy-dark: #0c2945; --navy: #154677; --sand: #e5c687; --sand-soft: #f5ead2;
+      --ink: #142334; --muted: #566577; --bg: #f6f4ef; --card: #ffffff; --line: #e3ded2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--navy); }
+    .wrap { max-width: 940px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    .hero {
+      position: relative; overflow: hidden; color: #fff; background: var(--navy-dark);
+      padding: 28px 0 44px;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(229,198,135,.22), transparent 38%),
+        radial-gradient(circle at 8% 110%, rgba(21,70,119,.9), transparent 45%);
+    }
+    .hero svg.net { position: absolute; right: -40px; top: 40px; width: 420px; opacity: .22; pointer-events: none; }
+    .hero .wrap { position: relative; z-index: 1; }
+    .logo img { height: 64px; width: auto; display: block; }
+    .eyebrow {
+      margin: 44px 0 0; color: var(--sand); font-size: 13px; font-weight: 650;
+      letter-spacing: .12em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 10px 0 16px; font-size: clamp(31px, 5.4vw, 50px); line-height: 1.08;
+      letter-spacing: -.02em; font-weight: 750; max-width: 760px;
+    }
+    h1 em { font-style: normal; color: var(--sand); }
+    .lead { margin: 0; max-width: 700px; color: rgba(255,255,255,.86); font-size: 18px; }
+    .facts {
+      display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 12px; margin: 30px 0 0; padding: 0;
+    }
+    .facts div {
+      background: rgba(255,255,255,.06); border: 1px solid rgba(229,198,135,.35);
+      border-radius: 12px; padding: 14px 16px;
+    }
+    .facts dt { color: var(--sand); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .facts dd { margin: 4px 0 0; font-size: 16px; line-height: 1.45; }
+
+    /* Contents */
+    main { padding: 40px 0 56px; }
+    h2 { font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+    .toc { list-style: none; margin: 0 0 36px; padding: 0; display: grid; gap: 10px; }
+    .toc a {
+      display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: baseline;
+      text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; padding: 14px 18px; transition: border-color .15s, transform .15s;
+    }
+    .toc a:hover { border-color: var(--navy); transform: translateY(-1px); }
+    .toc .num { grid-row: span 2; font-weight: 750; color: var(--navy); font-variant-numeric: tabular-nums; }
+    .toc .t { font-weight: 650; line-height: 1.35; }
+    .toc .who { color: var(--muted); font-size: 15px; }
+
+    /* Proposal cards */
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--sand);
+      border-radius: 14px; padding: 30px 32px 26px; margin: 0 0 22px; scroll-margin-top: 16px;
+      box-shadow: 0 1px 2px rgba(12,41,69,.04), 0 8px 24px rgba(12,41,69,.05);
+    }
+    .card-head { display: flex; gap: 16px; align-items: flex-start; }
+    .card-head .num {
+      flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--navy-dark); color: var(--sand); font-weight: 750; font-size: 15px;
+    }
+    h3 { margin: 4px 0 0; font-size: clamp(21px, 3vw, 25px); line-height: 1.25; color: var(--navy-dark); letter-spacing: -.01em; }
+    .meta {
+      display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 10px 28px;
+      margin: 20px 0 18px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .meta dt { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .meta dd { margin: 2px 0 0; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; padding: 8px 14px;
+      background: var(--navy); color: #fff; border-radius: 999px; text-decoration: none; font-size: 15px;
+      font-weight: 600; white-space: nowrap;
+    }
+    .btn:hover { background: var(--navy-dark); }
+    .desc p { margin: 0 0 14px; }
+    .desc h4 { margin: 22px 0 6px; font-size: 17px; color: var(--navy); }
+
+    /* Footer */
+    footer { background: var(--navy-dark); color: rgba(255,255,255,.8); padding: 30px 0 36px; font-size: 15px; }
+    footer .wrap { display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+    footer img { height: 40px; width: auto; display: block; }
+    footer a { color: var(--sand); }
+    footer p { margin: 0; }
+
+    @media (max-width: 720px) {
+      body { font-size: 16px; }
+      .wrap { padding: 0 16px; }
+      .logo img { height: 44px; }
+      .eyebrow { margin-top: 32px; }
+      .lead { font-size: 16.5px; }
+      .facts { grid-template-columns: 1fr; }
+      .hero svg.net { width: 300px; right: -90px; top: 70px; }
+      .card { padding: 22px 18px 18px; }
+      .meta { grid-template-columns: 1fr; }
+      .card-head .num { width: 38px; height: 38px; font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <svg class="net" viewBox="0 0 400 400" aria-hidden="true">
+      <g stroke="#e5c687" stroke-width="3" fill="none">
+        <path d="M40 80 L120 60 L190 120 L270 90 L350 140 M120 60 L150 170 L230 210 L270 90 M150 170 L80 230 L130 310 L230 290 L230 210 L320 250 L350 140 M230 290 L300 350"/>
+      </g>
+      <g fill="#e5c687">
+        <circle cx="40" cy="80" r="10"/><circle cx="120" cy="60" r="16"/><circle cx="190" cy="120" r="12"/>
+        <circle cx="270" cy="90" r="18"/><circle cx="350" cy="140" r="11"/><circle cx="150" cy="170" r="14"/>
+        <circle cx="230" cy="210" r="20"/><circle cx="80" cy="230" r="9"/><circle cx="130" cy="310" r="15"/>
+        <circle cx="230" cy="290" r="12"/><circle cx="320" cy="250" r="14"/><circle cx="300" cy="350" r="9"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <a class="logo" href="https://mbzuai.ac.ae"><img src="assets/mbzuai-logo-bilingual-white.svg" alt="Mohamed bin Zayed University of Artificial Intelligence"></a>
+      <p class="eyebrow">MVA forum &middot; 2 December 2026</p>
+      <h1>Research internships at MBZUAI for <em>MVA students</em>, 2027</h1>
+      <p class="lead">Faculty of the Division of Computing and Mathematical Sciences (CMS) at MBZUAI (Mohamed bin Zayed University of Artificial Intelligence), in Abu Dhabi, propose the research internships below to students of the MVA master's (Mathématiques, Vision, Apprentissage, ENS Paris-Saclay).</p>
+      <dl class="facts">
+          <div><dt>Length</dt><dd>At least 4 months, starting from April 2027.</dd></div>
+          <div><dt>Position at MBZUAI</dt><dd>Visiting Student.</dd></div>
+          <div><dt>How to apply</dt><dd>Contact the professor who proposes the internship; the email address is given with each proposal.</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>3 proposals</h2>
+      <ol class="toc">
+          <li><a href="#proposal-1"><span class="num">01</span><span class="t">GNNs for Relational Data and Databases</span><span class="who">Qirong Ho, with Yanlei Diao</span></a></li>
+          <li><a href="#proposal-2"><span class="num">02</span><span class="t">Formal Verification for Code Generation by Language Models</span><span class="who">Youcheng Sun</span></a></li>
+          <li><a href="#proposal-3"><span class="num">03</span><span class="t">Mechanism-Aware Graph Learning for Drug Repurposing in Alzheimer's Disease</span><span class="who">Mohammad Yaqub</span></a></li>
+      </ol>
+
+      <article class="card" id="proposal-1">
+        <div class="card-head">
+          <span class="num">01</span>
+          <h3>GNNs for Relational Data and Databases</h3>
+        </div>
+        <dl class="meta">
+          <div><dt>Supervisors</dt><dd>Qirong Ho (MBZUAI) and Yanlei Diao (École Polytechnique)</dd></div><div><dt>Duration</dt><dd>4 months, starting April 2027</dd></div>
+          <div><dt>Contact</dt><dd><a class="btn" href="mailto:qirong.ho@mbzuai.ac.ae"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg><span>qirong.ho@mbzuai.ac.ae</span></a></dd></div>
+        </dl>
+        <div class="desc">
+          <p>This internship is a collaboration between Prof Qirong Ho (MBZUAI) and Prof Yanlei Diao (École Polytechnique). Interns will choose from one of two topics:</p>
+          <h4>Topic A — GNNs at Scale: How Can We Train Them Faster?</h4>
+          <p>Graph neural networks (GNNs) have potential in applications ranging from fraud detection to healthcare, but recent benchmarking by our group shows that many GNNs struggle to scale to graphs with millions of nodes and edges. This internship will explore how to train GNNs efficiently on large graphs using multiple GPUs. Where does training slow down most: data loading, GPU memory, or communication between GPUs? How can we batch or partition graphs to keep GPUs equally busy when some parts of the graph are much denser than others? Can the training system automatically choose a strategy based on the graph and the available hardware? The student will select one of these questions, prototype an approach, and measure how it affects training time, memory use, and model accuracy.</p>
+          <h4>Topic B — Beyond Tables: A Foundation Model for Temporal and Relational Data</h4>
+          <p>Relational foundation models learn from linked tables. But in data such as electronic health records, when events happen and in what order can matter as much as how records are linked. This internship will contribute to building a foundation model that learns from both relational structure and the way data evolve over time. How should a graph represent relationships across tables, event order, and irregular time gaps? What pretraining strategy best captures both structure and timing: predicting masked attributes, reconstructing relationships, or predicting future events? How much labeled data is needed to fine-tune the model for a new prediction task? The student will focus on one of these questions and test it using an existing graph-learning pipeline.</p>
+        </div>
+      </article>
+      <article class="card" id="proposal-2">
+        <div class="card-head">
+          <span class="num">02</span>
+          <h3>Formal Verification for Code Generation by Language Models</h3>
+        </div>
+        <dl class="meta">
+          <div><dt>Supervisor</dt><dd>Youcheng Sun</dd></div><div><dt>Duration</dt><dd>4 months</dd></div>
+          <div><dt>Contact</dt><dd><a class="btn" href="mailto:youcheng.sun@mbzuai.ac.ae"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg><span>youcheng.sun@mbzuai.ac.ae</span></a></dd></div>
+        </dl>
+        <div class="desc">
+          <p>A language model can write a program that passes its tests and still fails on an input nobody thought to try. Formal verification offers a way to reason mathematically about whether a program meets its requirements across all permitted inputs.</p>
+          <p>During this internship, you will develop methods that use formal verification to guide language models as they generate code. The aim is to provide guarantees about the code’s functional behaviour and security.</p>
+          <p>An interest in mathematical reasoning, programming languages, or machine learning is a good starting point. Prior programming experience is helpful, and you can learn the verification tools during the internship.</p>
+        </div>
+      </article>
+      <article class="card" id="proposal-3">
+        <div class="card-head">
+          <span class="num">03</span>
+          <h3>Mechanism-Aware Graph Learning for Drug Repurposing in Alzheimer's Disease</h3>
+        </div>
+        <dl class="meta">
+          <div><dt>Supervisor</dt><dd>Mohammad Yaqub</dd></div><div><dt>Duration</dt><dd>4 months</dd></div>
+          <div><dt>Contact</dt><dd><a class="btn" href="mailto:mohammad.yaqub@mbzuai.ac.ae"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg><span>mohammad.yaqub@mbzuai.ac.ae</span></a></dd></div>
+        </dl>
+        <div class="desc">
+          <p>Alzheimer's disease involves molecular alterations across interacting genes, proteins, and biological pathways, yet many computational drug repurposing methods rank compounds using isolated drug-target relationships or transcriptional signature reversal. Although these approaches can identify compounds that oppose disease-associated expression patterns, they do not necessarily establish how the compounds act on relevant disease mechanisms. This project asks whether explicitly modeling biological interactions and pathway-level evidence can improve the reliability and interpretability of computational drug prioritization for Alzheimer's disease.</p>
+          <p>The student will develop a mechanism-aware heterogeneous graph learning framework connecting genes, proteins, biological pathways, and drug compounds. The graph will integrate Alzheimer's disease-associated transcriptomic signatures, molecular interaction networks, pathway memberships, drug-target relationships, and drug-induced perturbation profiles. Graph representations will be learned to prioritize compounds according to their predicted effects on disease-relevant molecular subnetworks. A central machine learning challenge will be to incorporate mechanism-consistency constraints and interpretable subgraph evidence, allowing drug rankings to be supported by biologically meaningful interactions rather than similarity scores alone.</p>
+          <p>The project will use accessible or approved research resources, including AMP-AD, LINCS L1000, Open Targets, and ChEMBL. Experiments will compare the framework against transcriptional signature reversal, network-proximity methods, and graph-based drug repurposing baselines. Evaluation will examine ranking stability, generalization to held-out molecular relationships, and consistency with independent genetic, pathway, or pharmacological evidence, with careful separation of training and validation information. The expected outcome is a reproducible graph learning pipeline and a mechanistically supported ranking of potential Alzheimer's drug candidates for subsequent experimental assessment, without claiming that computational predictions establish therapeutic efficacy.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="https://mbzuai.ac.ae"><img src="assets/mbzuai-logo-en-white.svg" alt="MBZUAI"></a>
+      <p>Computing and Mathematical Sciences Division, MBZUAI, Abu Dhabi.<br>Last updated 23 November 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>
