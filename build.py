@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-UPDATED = "23 November 2026"
+UPDATED = "2 December 2026"
 
 
 def inline(s):

@@ -153,11 +153,12 @@
 
   <main>
     <div class="wrap">
-      <h2>3 proposals</h2>
+      <h2>4 proposals</h2>
       <ol class="toc">
           <li><a href="#proposal-1"><span class="num">01</span><span class="t">GNNs for Relational Data and Databases</span><span class="who">Qirong Ho, with Yanlei Diao</span></a></li>
           <li><a href="#proposal-2"><span class="num">02</span><span class="t">Formal Verification for Code Generation by Language Models</span><span class="who">Youcheng Sun</span></a></li>
           <li><a href="#proposal-3"><span class="num">03</span><span class="t">Mechanism-Aware Graph Learning for Drug Repurposing in Alzheimer's Disease</span><span class="who">Mohammad Yaqub</span></a></li>
+          <li><a href="#proposal-4"><span class="num">04</span><span class="t">Teaching Humanoid Robots to Rearrange a Room with World-Action Models</span><span class="who">Ivan Laptev</span></a></li>
       </ol>
 
       <article class="card" id="proposal-1">
@@ -207,13 +208,29 @@
           <p>The project will use accessible or approved research resources, including AMP-AD, LINCS L1000, Open Targets, and ChEMBL. Experiments will compare the framework against transcriptional signature reversal, network-proximity methods, and graph-based drug repurposing baselines. Evaluation will examine ranking stability, generalization to held-out molecular relationships, and consistency with independent genetic, pathway, or pharmacological evidence, with careful separation of training and validation information. The expected outcome is a reproducible graph learning pipeline and a mechanistically supported ranking of potential Alzheimer's drug candidates for subsequent experimental assessment, without claiming that computational predictions establish therapeutic efficacy.</p>
         </div>
       </article>
+      <article class="card" id="proposal-4">
+        <div class="card-head">
+          <span class="num">04</span>
+          <h3>Teaching Humanoid Robots to Rearrange a Room with World-Action Models</h3>
+        </div>
+        <dl class="meta">
+          <div><dt>Supervisor</dt><dd>Ivan Laptev</dd></div><div><dt>Duration</dt><dd>4 to 6 months, starting April 2027</dd></div>
+          <div><dt>Contact</dt><dd><a class="btn" href="mailto:ivan.laptev@mbzuai.ac.ae"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg><span>ivan.laptev@mbzuai.ac.ae</span></a></dd></div>
+        </dl>
+        <div class="desc">
+          <p>How can a humanoid robot push a box against a wall or move a chair to make room at a table? This Master’s internship in Prof. Ivan Laptev’s Embodied Perception lab [1] at MBZUAI will build on iGPC [2], our humanoid controller for tasks such as pushing a box while walking. The project will start with one household task in simulation, moving a box to a specified position and orientation.</p>
+          <p>The project will train a World-Action Model (WAM) on simulated interactions. Given a depth image, the robot’s body state, and a proposed sequence of actions, the model will predict how the robot and box will move. The project will then use the model as a differentiable simulator to fine-tune the pushing policy. Can the robot learn where to push to turn the box and when to stop so it reaches the target? The project will compare the resulting policy with the original iGPC controller by measuring placement accuracy and how often the robot stays balanced across different box weights and floor surfaces. Moving a second household object, such as a chair, would provide a natural extension.</p>
+          <p>[1] Embodied Perception Lab @MBZUAI</p>
+          <p>[2] Muraleedharan et al. "iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction." arXiv preprint arXiv:2610.08120 (2026).</p>
+        </div>
+      </article>
     </div>
   </main>
 
   <footer>
     <div class="wrap">
       <a href="https://mbzuai.ac.ae"><img src="assets/mbzuai-logo-en-white.svg" alt="MBZUAI"></a>
-      <p>Computing and Mathematical Sciences Division, MBZUAI, Abu Dhabi.<br>Last updated 23 November 2026.</p>
+      <p>Computing and Mathematical Sciences Division, MBZUAI, Abu Dhabi.<br>Last updated 2 December 2026.</p>
     </div>
   </footer>
 </body>
